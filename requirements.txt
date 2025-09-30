@@ -1,0 +1,7 @@
+# requirements.txt
+streamlit
+pandas
+openpyxl  # Required by pandas for reading/writing .xlsx files
+python-calamine
+nicegui
+python-multipart
